@@ -1,6 +1,6 @@
   
 {
-    "start_hidden": true,
+    "start_hidden": false,
     "ipc": true,
     "on-sigusr1": "hide",
     "on-sigusr2": "show",
@@ -20,6 +20,7 @@
 		"pulseaudio",
 		"network",
 		"backlight",
+		"custom/finals",
 		"power-profiles-daemon",
 		"battery",
 		"tray",
@@ -38,7 +39,7 @@
 			"3": "  ",
 			"4": " 󰎉 ",
 			"5": "  ",
-			"default": ""
+			"default": "  "
 		}
 	},
 		"network": {
@@ -152,7 +153,7 @@
 	"custom/power": {
 		"tooltip": false,
 		"on-click": "hyprctl dispatch exit ",
-		"format": "⏻"
+		"format": "󰤄"
 	},
 	"power-profiles-daemon": {
 		"format": "{icon}",
@@ -164,5 +165,11 @@
 			"balanced": "󰾅 ",
 			"power-saver": "󰾆 "
 		}
-	}
+	},
+	"custom/finals": {
+  		"exec": "~/.local/bin/finals bar",
+  		"return-type": "json",
+  		"interval": 5,
+  		"on-click": " ~/.local/bin/finals"
+		}
 }
